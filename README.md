@@ -1,0 +1,1 @@
+# insanos-launcher-info
