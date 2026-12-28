@@ -1,9 +1,52 @@
 # InsanosLauncher
 
-Private, non-commercial Minecraft: Java Edition launcher for a small group of friends.
+InsanosLauncher is a private, non-commercial desktop launcher for Minecraft: Java
+Edition, made for a small group of friends. It keeps everyone on the same game
+version, Fabric loader, mods and resource packs.
 
-- Every player signs in with their own Microsoft account and must own Minecraft: Java Edition.
-- Game files are downloaded directly from Mojang's official servers and are never redistributed.
-- It keeps everyone on the same game version, Fabric loader, mods and resource packs.
+## Status
 
-NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+In development. It is not available for public download, and its source code is
+in a private repository.
+
+## Sign-in and game ownership
+
+- Every player signs in with their own Microsoft account, on Microsoft's own page,
+  in their web browser. The launcher never sees or asks for the password.
+- The launcher uses the OAuth 2.0 authorization code flow with PKCE, as a public
+  client without a client secret.
+- After sign-in, it requests the player's Minecraft: Java Edition profile. Accounts
+  that do not own the game cannot play.
+- Authentication is always required. There is no offline-account or unlicensed mode.
+
+## Use of the Minecraft services API
+
+The API is used only to:
+
+1. Complete the official sign-in.
+2. Verify that the player owns Minecraft: Java Edition.
+3. Read the player's name and UUID, which are needed to start the game.
+
+## Game files
+
+- Minecraft and its Java runtime are downloaded directly from Mojang's official
+  servers. They are never modified or redistributed.
+- Fabric is downloaded from its official servers.
+- The group's administrator selects the mods and resource packs, and each modpack
+  is digitally signed.
+
+## Privacy
+
+- The session is stored only on the player's own PC, encrypted for their Windows user.
+- Microsoft and Minecraft tokens are sent only to the official Microsoft, Xbox
+  and Minecraft services.
+- No analytics, ads or payments.
+
+## Contact
+
+Open an issue in this repository.
+
+## Disclaimer
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR
+MICROSOFT.
