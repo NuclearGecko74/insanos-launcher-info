@@ -4,10 +4,19 @@ InsanosLauncher is a private, non-commercial desktop launcher for Minecraft: Jav
 Edition, made for a small group of friends. It keeps everyone on the same game
 version, Fabric loader, mods and resource packs.
 
+## Download
+
+Get the installer for 64-bit Windows 10 and 11 from the
+[latest release](https://github.com/NuclearGecko74/insanos-launcher-info/releases/latest).
+The launcher then keeps itself up to date.
+
+Windows may show a SmartScreen warning, because the installer has no code-signing
+certificate.
+
 ## Status
 
-In development. It is not available for public download, and its source code is
-in a private repository.
+In development. Sign-in will not work until Mojang approves the application. The
+source code is in a private repository.
 
 ## Sign-in and game ownership
 
