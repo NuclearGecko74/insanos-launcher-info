@@ -15,8 +15,7 @@ certificate.
 
 ## Status
 
-In development. Sign-in will not work until Mojang approves the application. The
-source code is in a private repository.
+In development. The source code is in a private repository.
 
 ## Sign-in and game ownership
 
